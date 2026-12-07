@@ -6,7 +6,7 @@ helm = "4.3.3"
 
 # cilium-hubble パターン
 cilium-cli = "0.20.3"
-"aqua:cilium/hubble" = "1.20.4"
+"aqua:cilium/hubble" = "1.20.5"
 
 # デモ・設定スクリプト
 jq = "1.8.2"
